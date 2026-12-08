@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+reports/
+rapport/
+*.db
+
+# Secrets : seul le fichier d'exemple est versionné
+secrets/*
+!secrets/db_password.example.txt
+.env
+
+# IDE
+.vscode/
+.idea/
